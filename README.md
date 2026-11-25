@@ -66,7 +66,7 @@
 
 Abblix builds identity infrastructure for .NET: Abblix OIDC Server, an OpenID Foundation certified OpenID Connect / OAuth 2.0 server library distributed on NuGet and deployed inside the customer's own perimeter, and Abblix Account, a free hosted authentication service (passkeys, MFA) whose OpenID Provider publishes discovery metadata at account.abblix.com. Licensing is tiered Community (free), Pro and Enterprise, priced by company size.
 
-**Areas:** Company · Identity · OpenID Connect · Authentication · .NET · Shared Signals
+**Areas:** Company · Identity · OpenID Connect · OAuth · Authentication · .NET · Shared Signals
 
 ## Abblix on APIs.io
 
@@ -126,18 +126,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 30.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.7** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
+| Discoverability | 83.9 |
 | Contract quality | 17.8 |
 | Contract governance | 22.0 |
-| Operational transparency | 31.6 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 31.6 |
+| Access clarity | 38.3 |
 
-**Agent readiness 28.1** — agent-aware
+**Agent readiness 30.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -153,13 +153,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
